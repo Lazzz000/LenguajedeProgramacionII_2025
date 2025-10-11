@@ -33,6 +33,7 @@ public class ClassCrudEmpleadoImp  implements IEmpleado{
 
 	@Override
 	public void actualizarEmpleado(TblEmpleado tblempleado) {
+<<<<<<< HEAD
 		//establecemos conexion con la unidad de persistencia
 		EntityManagerFactory  conex=Persistence.createEntityManagerFactory("ProyectoMavenJpa2025");
 	//menejador de entidades segun unidad de persistencia....
@@ -52,6 +53,9 @@ public class ClassCrudEmpleadoImp  implements IEmpleado{
 
 	@Override
 	public void eliminarEmpleado(TblEmpleado tblempleado) {
+=======
+		// TODO Auto-generated method stub
+>>>>>>> c1eaee29189924f4712c4b790a7c56b028adca8f
 		//establecemos conexion con la unidad de persistencia
 				EntityManagerFactory  conex=Persistence.createEntityManagerFactory("ProyectoMavenJpa2025");
 			//menejador de entidades segun unidad de persistencia....
@@ -59,6 +63,7 @@ public class ClassCrudEmpleadoImp  implements IEmpleado{
 				//************realizamos el proceso.....
 				    //iniciar la transaccion...
 				em.getTransaction().begin();
+<<<<<<< HEAD
 				//recuperar el código al eliminar....
 				TblEmpleado elim=em.merge(tblempleado);
 				//eliminado d ela bd
@@ -71,6 +76,24 @@ public class ClassCrudEmpleadoImp  implements IEmpleado{
 				 em.close();
 				
 				
+=======
+				    //registramos datos...
+				     //si fuera JDBC seria insert into tbl_empleado values......
+				em.merge(tblempleado);
+				//confirmamos
+				em.getTransaction().commit();
+				//cerramos
+				em.close();
+			
+		
+		
+	} //fin del metodo actualizar...
+
+	@Override
+	public void eliminarEmpleado(TblEmpleado tblempleado) {
+		// TODO Auto-generated method stub
+		
+>>>>>>> c1eaee29189924f4712c4b790a7c56b028adca8f
 	} //fin del metodo eliminar....
 
 	@Override
@@ -95,6 +118,7 @@ public class ClassCrudEmpleadoImp  implements IEmpleado{
 
 	@Override
 	public TblEmpleado buscarEmpleado(TblEmpleado tblempleado) {
+<<<<<<< HEAD
 		//establecemos conexion con la unidad de persistencia
 		EntityManagerFactory  conex=Persistence.createEntityManagerFactory("ProyectoMavenJpa2025");
 	//menejador de entidades segun unidad de persistencia....
@@ -110,6 +134,10 @@ public class ClassCrudEmpleadoImp  implements IEmpleado{
 	em.close();
 	//retonamos
 	return buscar;
+=======
+		// TODO Auto-generated method stub
+		return null;
+>>>>>>> c1eaee29189924f4712c4b790a7c56b028adca8f
 	} //fin del metodo buscar.....
 
 } //fin de la clase....

@@ -1,5 +1,9 @@
 Manifest-Version: 1.0
 Built-By: SUITE
+<<<<<<< HEAD
 Build-Jdk: 1.8.0_462
+=======
+Build-Jdk: 1.8.0_461
+>>>>>>> c1eaee29189924f4712c4b790a7c56b028adca8f
 Created-By: Maven Integration for Eclipse
 
